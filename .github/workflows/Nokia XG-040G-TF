@@ -1,4 +1,4 @@
-name: Release PonWrt
+name: Release PonWrt for Nokia XG-040G-TF only
 run-name: Release PonWrt ${{ inputs.tag }}
 
 on:
