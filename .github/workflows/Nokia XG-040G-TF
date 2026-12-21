@@ -1,5 +1,5 @@
-name: Release PonWrt for Nokia XG-040G-TF only
-run-name: Release PonWrt  for Nokia XG-040G-TF only ${{ inputs.tag }}
+name: Nokia XG-040G-TF
+run-name: Nokia XG-040G-TF ${{ inputs.tag }}
 
 on:
   workflow_dispatch:
